@@ -12,7 +12,7 @@ Choose **Runtime → Change runtime type** in Colab and select a GPU. Run steps 
 2. **Check the installation.** The prediction command prints its supported options.
 3. **Upload one photo.** Select a JPG or PNG from your computer.
 4. **Generate the scene.** The first run downloads the model weights. When prediction finishes, the cell prints the output path and file size.
-5. **Preview the scene in Colab.** Render a camera move from the PLY file, then press play in the notebook. The first render can take several minutes to compile the CUDA extension.
+5. **Generate and play the MP4.** In 5a, SHARP loads the PLY and renders a camera move. The progress bar counts completed frames and may stay at zero during the first CUDA build. Once the MP4 is ready, run 5b to play it.
 6. **Download the PLY file.** Open it in a viewer that supports 3D Gaussian splatting.
 7. **Download the MP4 video.** Save the color video shown in step 5. You can skip step 6 for a video-only download.
 
